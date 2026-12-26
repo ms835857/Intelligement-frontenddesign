@@ -3,7 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Intelligement - Tech Training & Career Launchpad (Design Prototype)</title>
+    <title>Intelligement | Technology training prototype</title>
+    <meta property="og:title" content="Intelligement | Technology training prototype">
+    <meta property="og:description" content="Intelligement provides industry-focused tech training for university students in Pakistan. Fullstack Web Development &amp; AI Automation.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Intelligement | Technology training prototype">
+    <meta name="twitter:description" content="Intelligement provides industry-focused tech training for university students in Pakistan. Fullstack Web Development &amp; AI Automation.">
     <meta name="description" content="Intelligement provides industry-focused tech training for university students in Pakistan. Fullstack Web Development & AI Automation.">
     <link rel="icon" type="image/png" href="../IntelligementApp/wwwroot/favicon.png">
     <link rel="stylesheet" href="style.css">
@@ -791,6 +797,14 @@
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') closeReviewModalDirect();
         });
+    </script>
+    <script>
+        // The standalone prototype may run without the parent application assets.
+        for (const image of document.querySelectorAll('img[src*="IntelligementApp/"]')) {
+            const fallback = () => image.replaceWith(document.createTextNode(image.alt));
+            image.addEventListener("error", fallback, { once: true });
+            if (image.complete && !image.naturalWidth) fallback();
+        }
     </script>
 </body>
 </html>

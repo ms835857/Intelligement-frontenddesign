@@ -1531,3 +1531,14 @@ a:hover {
         padding: 25px 20px;
     }
 }
+
+@media (max-width: 650px) {
+    .prototype-bar { position: static; padding: 8px; }
+    .prototype-bar, .prototype-nav, .nav-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        height: auto;
+    }
+    .prototype-tab-btn { padding: 6px 9px; }
+}
